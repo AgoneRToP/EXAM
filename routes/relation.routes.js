@@ -1,6 +1,5 @@
 import { Router } from "express";
-import { getUserPosts } from "../controllers/relation.controller";
-import { getPostComments } from "../controllers/comments.controller";
+import { getUserPosts, getPostComments } from "../controllers/relation.controller.js";
 
 const relationRouter = Router;
 

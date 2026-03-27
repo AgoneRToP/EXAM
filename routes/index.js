@@ -7,6 +7,12 @@ import relationRouter from "./relation.routes.js";
 
 const apiRouter = Router();
 
-apiRouter.use(userRouter, postRouter, commentRouter, likeRouter, relationRouter);
+apiRouter.use(
+  userRouter,
+  postRouter,
+  commentRouter,
+  likeRouter,
+  relationRouter,
+);
 
 export default apiRouter;
